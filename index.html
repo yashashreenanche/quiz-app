@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="quiz-container">
+        
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <div class="logo">🚀</div>
+            <h2>Welcome to the Quiz!</h2>
+            <p class="subtitle">Test your knowledge with these quick questions. Are you ready?</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+            <div id="quiz">
+                <div class="quiz-header">
+                    <div class="progress-container">
+                        <div id="progress-bar"></div>
+                    </div>
+                    <div class="question-info">
+                        <span id="question-tracker"></span>
+                    </div>
+                    <h2 id="question" class="animate-in">Loading question...</h2>
+                </div>
+                <ul id="options">
+                    <!-- Options injected by JS -->
+                </ul>
+            </div>
+            <div class="quiz-footer">
+                <button id="submit" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result" class="hidden">
+            <div class="trophy">🏆</div>
+            <h2>Quiz Complete!</h2>
+            <h3 id="score-text">You scored X out of Y</h3>
+            <button id="reload">Try Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
